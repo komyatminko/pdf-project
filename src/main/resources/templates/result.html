@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html xmlns:th="https://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>PDF.js Viewer</title>
+  <style>
+    #pdf-render {
+      border: 1px solid black;
+      max-width: 100%;
+    }
+    .controls {
+      margin-bottom: 10px;
+    }
+    .controls button {
+      margin-right: 10px;
+    }
+  </style>
+</head>
+<body>
+	
+<div class="controls">
+  <button onclick="prevPage()">Previous</button>
+  <button onclick="nextPage()">Next</button>
+  <button onclick="zoomIn()">Zoom In</button>
+  <button onclick="zoomOut()">Zoom Out</button>
+  <button onclick="rotate()">Rotate</button>
+  <button onclick="printPDF()">Print</button>
+  <span>Page: <span id="page-num"></span> / <span id="page-count"></span></span>
+</div>
+
+<canvas id="pdf-render"></canvas>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="/js/result.js"></script>
+</body>
+</html>
